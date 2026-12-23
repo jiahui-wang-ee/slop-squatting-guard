@@ -1,0 +1,11 @@
+{
+  "min_age_days": 30,
+  "min_releases": 2,
+  "fail_on": "HIGH",
+  "allowlist": [
+    "my-internal-helper"
+  ],
+  "denylist": [
+    "known-bad-package"
+  ]
+}
